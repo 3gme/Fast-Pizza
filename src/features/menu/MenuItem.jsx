@@ -12,8 +12,6 @@ function MenuItem({ pizza }) {
   const itemQuantity = useSelector(getItemQuantityById(id));
   const isInCart = itemQuantity > 0;
 
-  console.log(isInCart);
-
   function handleAddToCart() {
     const newItem = {
       pizzaId: id,
